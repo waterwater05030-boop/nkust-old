@@ -1,0 +1,15 @@
+# Large model files and checkpoints
+output_dir/
+model/
+
+# PyTorch wheel files
+*.whl
+
+# Excel files (if not needed in version control)
+*.xlsx
+
+# Cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
